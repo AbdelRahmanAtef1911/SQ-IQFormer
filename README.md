@@ -97,7 +97,7 @@ of one group of layers at a time shows that a fusion layer with 0.44 % of the co
 ## Installation
 
 ```bash
-git clone https://github.com/abdelrahmanatef1911/SQ-IQFormer.git
+git clone https://github.com/AbdelRahmanAtef1911/SQ-IQFormer.git
 cd SQ-IQFormer
 pip install -r requirements.txt
 ```
