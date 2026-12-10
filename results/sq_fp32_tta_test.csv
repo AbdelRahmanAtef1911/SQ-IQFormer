@@ -1,0 +1,11 @@
+model,seed,overall_no_tta,band_no_tta,overall_guard,band_guard
+SQ-IQFormer,1,64.60,80.94,64.71,81.56
+SQ-IQFormer,2,64.13,79.50,64.30,79.86
+SQ-IQFormer,3,63.83,79.62,64.09,80.49
+SQ-IQFormer,4,64.41,80.61,64.47,80.90
+SQ-IQFormer,5,63.90,78.83,64.28,79.89
+SQ-IQFormer-Lite,1,63.87,78.93,64.00,79.68
+SQ-IQFormer-Lite,2,64.00,79.39,63.98,79.23
+SQ-IQFormer-Lite,3,63.91,78.84,64.01,79.39
+SQ-IQFormer-Lite,4,63.73,78.92,63.81,79.07
+SQ-IQFormer-Lite,5,63.49,78.39,63.73,78.80

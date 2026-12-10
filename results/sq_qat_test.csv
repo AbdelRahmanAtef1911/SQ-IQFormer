@@ -1,0 +1,7 @@
+model,seed,FP32,PTQ_W4A4_start,QAT_W4A4,delta_pp
+SQ-IQFormer,1,64.60,61.54,64.30,-0.30
+SQ-IQFormer,2,64.13,58.80,64.00,-0.13
+SQ-IQFormer,3,63.83,58.53,63.45,-0.38
+SQ-IQFormer-Lite,1,63.87,42.54,63.02,-0.84
+SQ-IQFormer-Lite,2,64.00,47.11,62.92,-1.09
+SQ-IQFormer-Lite,3,63.91,29.69,62.66,-1.25
