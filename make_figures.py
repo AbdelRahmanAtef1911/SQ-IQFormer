@@ -47,7 +47,6 @@ def accuracy_per_snr(c):
 
 def accuracy_vs_memory(s):
     published = [('IQFormer', 0.355, 64.19, False), ('STF-GCN', 0.28, 64.35, False), ('CV-TRN', 0.169, 64.18, False),
-                 ('IQGCA', 0.05, 64.03, False), ('IDHNet', 0.17, 63.81, False), ('MCGDNN', 0.51, 63.0, False),
                  ('AMC-Net', 0.466, 62.40, False), ('MSTFFNet', 1.98, 67.33, True), ('IQCM-Net', 0.31, 65.72, True),
                  ('MC-IQFormer', 0.355, 68.52, True)]
     fig, ax = plt.subplots(figsize=(7, 3.6))
