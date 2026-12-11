@@ -33,12 +33,12 @@ Comparison in the format of Table II of the IQFormer paper:
 | IQFormer (published) | FP32 | 0.355 M | 1.42 | 93.91 | 40.33 | 93.15 | 64.19 |
 | IQFormer (reproduced) | FP32 | 0.355 M | 1.420 | 93.44 | 39.84 | 92.84 | 63.79 |
 | **SQ-IQFormer** | FP32 | 0.355 M | 1.420 | 93.86 | 40.09 | 93.47 | 64.17 |
-| **SQ-IQFormer** | W8A8 | 0.355 M | 0.390 | 93.95 | 40.08 | 93.46 | 64.16 |
-| **SQ-IQFormer** | W4A4 | 0.355 M | 0.220 | 93.74 | 39.76 | 93.32 | 63.92 |
+| **SQ-IQFormer** | W8A8 | 0.355 M | 0.392 | 93.95 | 40.08 | 93.46 | 64.16 |
+| **SQ-IQFormer** | W4A4 | 0.355 M | 0.218 | 93.74 | 39.76 | 93.32 | 63.92 |
 | **SQ-IQFormer** | W4A4, 8-bit stems/fusion/head | 0.355 M | 0.220 | 93.77 | 39.83 | 93.46 | 64.03 |
-| **SQ-IQFormer-Lite** | FP32 | 0.091 M | 0.360 | 94.09 | 39.40 | 93.48 | 63.80 |
+| **SQ-IQFormer-Lite** | FP32 | 0.091 M | 0.365 | 94.09 | 39.40 | 93.48 | 63.80 |
 | **SQ-IQFormer-Lite** | W8A8 | 0.091 M | 0.110 | 93.93 | 39.29 | 93.46 | 63.73 |
-| **SQ-IQFormer-Lite** | W4A4 | 0.091 M | 0.070 | 93.06 | 38.53 | 92.40 | 62.87 |
+| **SQ-IQFormer-Lite** | W4A4 | 0.091 M | 0.066 | 93.06 | 38.53 | 92.40 | 62.87 |
 
 
 Test accuracy (%) at every SNR level (bold: best in the row). Published: the per-SNR results released with IQFormer
